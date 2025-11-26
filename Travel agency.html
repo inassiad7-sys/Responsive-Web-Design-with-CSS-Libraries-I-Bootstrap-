@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+  <link 
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" 
+    rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+<link
+  href="https://cdnjs.cloudflare.com/ajax/libs/mdb-ui-kit/6.3.1/mdb.min.css"
+  rel="stylesheet"
+/>
+
+<link
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  rel="stylesheet"
+/>
+
+
+<script
+  type="text/javascript"
+  src="https://cdnjs.cloudflare.com/ajax/libs/mdb-ui-kit/6.3.1/mdb.min.js"
+></script>
+
+  <title>Travel Agency</title>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg bg-light shadow-sm">
+  <div class="container">
+
+    <!-- Logo + Nom -->
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="logo.png" alt="Agency Logo" width="80" height="80" class="me-2">
+      <span class="fw-bold">Travel Agency</span>
+    </a>
+
+    <!-- Mobile menu button -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+            data-bs-target="#navbarNav" aria-controls="navbarNav" 
+            aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Navigation links -->
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link active" href="#home">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#destinations">Destinations</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#tours">Tours</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#contact">Contact</a>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+</nav>
+
+
+
+  <!-- HERO SECTION (placeholder) -->
+<header class="hero-header text-center">
+  <div class="hero-content">
+    <h1 class="display-4 text-white fw-bold">Explore The World</h1>
+    <p class="lead text-white mb-4">Discover amazing places with our exclusive travel packages.</p>
+    <a href="#destinations" class="btn btn-primary btn-lg">Get Started with US </a>
+  </div>
+</header>
+
+<!-- Destinations Section -->
+<section id="destinations" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-4">Our Top Destinations</h2>
+    <div class="row">
+      <div class="col-md-4 mb-3">
+        <div class="card" style="width: 18rem;">
+          <img class="card-img-top" src="paris.jpg" alt="Card image cap">
+          <div class="card-body">
+            <h5 class="card-title">Paris</h5>
+            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+            <a href="#" class="btn btn-primary">Learn More </a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <div class="card" style="width: 18rem;">
+          <img class="card-img-top" src="madrid.jpg" alt="Card image cap">
+          <div class="card-body">
+            <h5 class="card-title">Madrid</h5>
+            <p class="card-text">Madrid is a vibrant, energetic city that blends historic charm with modern flair, renowned for its world-class art museums, lively nightlife, and rich gastronomy.</p>
+            <a href="#" class="btn btn-primary">Learn More</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <div class="card" style="width: 18rem;">
+          <img class="card-img-top" src="maldivies.jpg" alt="Card image cap">
+          <div class="card-body">
+            <h5 class="card-title">Maldivies</h5>
+            <p class="card-text">The Maldives is a tropical paradise known for its stunning white sand beaches, crystal-clear turquoise waters, and vibrant marine life.</p>
+            <a href="#" class="btn btn-primary">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Tours Section -->
+<section id="tours" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Our Tour packages.</h2>
+    <div class="accordion accordion-flush" id="accordionFlushExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header" id="flush-headingOne">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+        Paris Tour Packages
+      </button>
+    </h2>
+    <div id="flush-collapseOne" class="accordion-collapse collapse" aria-labelledby="flush-headingOne" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">Paris tour packages generally focus on cultural exploration, combining central hotels, airport transfers, public transport access, and guided visits to iconic sites such as the Eiffel Tower and the Louvre, while allowing free time for independent discovery of the City of Light</div>
+        <br><a href="https://www.getyourguide.com/fr-fr/paris-l16/?visitor-id=V9BNLQUP8C6TAI4NNDEVTMTOIJJ8UJYL&locale_autoredirect_optout=true" class="btn btn-sm btn-primary mt-2">View Details</a>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header" id="flush-headingTwo">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+        Madrid Tour Packages
+      </button>
+    </h2>
+    <div id="flush-collapseTwo" class="accordion-collapse collapse" aria-labelledby="flush-headingTwo" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">packages emphasize history, art, and the vibrant lifestyle, often including accommodation, panoramic city tours, entry to the Prado museum, and culinary experiences or day trips to nearby cities like Toledo.</div>
+        <br><a href="https://www.tourradar.com/d/madrid?srsltid=AfmBOooHpdwQJQSpXyP1DpQ3fOV9KbvaRbX_GoXmW4IiYoQ-hPIEysAU" class="btn btn-sm btn-primary mt-2">View Details</a>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header" id="flush-headingThree">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
+        Maldives Tour Packages
+      </button>
+    </h2>
+    <div id="flush-collapseThree" class="accordion-collapse collapse" aria-labelledby="flush-headingThree" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">centered on relaxation and marine activities, offering all-inclusive or half-board stays in overwater bungalows on private resort islands, with speedboat or seaplane transfers included, as well as opportunities for snorkeling and other water sports.</div>
+        <br><a href="https://www.makemytrip.com/holidays-international/maldives-vacation-tour-packages.html" class="btn btn-sm btn-primary mt-2">View Details</a>
+    </div>
+  </div>
+</div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-4">Contact Us</h2>
+    <form class="mx-auto" style="max-width: 600px;">
+      <div class="mb-3">
+        <label for="name" class="form-label">Name</label>
+        <input type="text" class="form-control" id="name" placeholder="Enter your name">
+      </div>
+      <div class="mb-3">
+        <label for="email" class="form-label">Email Address</label>
+        <input type="email" class="form-control" id="email" placeholder="Enter your email">
+      </div>
+      <div class="mb-3">
+        <label for="message" class="form-label">Message</label>
+        <textarea class="form-control" id="message" rows="5" placeholder="Your message"></textarea>
+      </div>
+      <div class="text-center">
+        <button type="submit" class="btn btn-primary btn-lg">Send Message</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+ 
+ <footer class="bg-body-tertiary text-center">
+  <div class="container p-4 pb-0">
+    <section class="mb-4">
+   
+     <a class="btn btn-primary btn-floating m-1" href="#!" role="button">
+      <i class="fab fa-facebook-f"></i>
+    </a>
+
+    <a class="btn text-white btn-floating m-1" style="background-color: #dd4b39;" href="#!" role="button">
+        <i class="fab fa-google"></i>
+      </a>
+
+    <a class="btn text-white btn-floating m-1" style="background-color: #ac2bac;" href="#!" role="button">
+      <i class="fab fa-instagram"></i>
+    </a>
+    </section>
+    
+  </div>
+ 
+
+  <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.05);">
+    © 2025 Copyright
+
+  </div>
+
+</footer>
+</body>
+</html>

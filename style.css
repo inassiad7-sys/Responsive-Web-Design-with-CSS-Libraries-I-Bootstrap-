@@ -1,5 +1,5 @@
 .hero-header {
-  background: url('hero1.jpg') center/cover no-repeat;
+  background: url('hero.jpg') center/cover no-repeat;
   height: 90vh; /* prend presque toute la hauteur de la fenêtre */
   display: flex;
   align-items: center; /* centre verticalement */
